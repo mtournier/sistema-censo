@@ -1,0 +1,311 @@
+<!--Obligatorio de Programación 1 - 1er semestre 2023 - Realizado por: Manuel Pirez y Matías Tournier-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Obligatorio P1 - Pirez - Tournier</title>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!--Icono de la página-->
+    <link rel="shortcut icon" href="img/logo.jpg">
+
+    <!--JavaScript-->
+    <script src='js/clases.js'></script>
+    <script src='js/menu.js'></script>
+    <script src='js/libreria.js'></script>
+    <script src='js/funciones.js'></script>
+
+    <!--Responsive-->
+    <meta name="viewport" content="width=device-width, initial-scale=0.8">
+</head>
+
+<body>
+    <div id="screenLogin">
+        <!--Inicio de sesión-->
+        <div id="screenInicial">
+            <h2>Inicio de sesión</h2>
+            <img id="logo" src="img/logo.jpg" alt="logo">
+            <label for="comboLogin">Tipo de ingreso:</label>
+            <select id="comboLogin">
+                <option>Seleccione...</option>
+                <option>CENSISTA</option>
+                <option>INVITADO</option>
+            </select><br><br>
+        </div>
+
+        <!--Inicio de sesión CENSISTA-->
+        <div id="screenLogCensista">
+            <form id="loginCensista">
+                <label for="nombreUsuario">Ingrese nombre de usuario:</label><br>
+                <input type="text" id="nombreUsuario" value="manuelpirez01"><br><br>
+                <label for="passUsuario">Ingrese contraseña:</label><br>
+                <input type="password" id="passUsuario" value="Ma1234"><br><br>
+                <input type="button" id="btnLogin" value="Ingresar">
+                <input type="button" id="btnARegistro" value="Registrarse">
+
+            </form>
+        </div>
+
+        <!--Inicio de sesión INVITADO-->
+        <div id="screenLogInvitado">
+            <form id="loginInvitado">
+                <input type="button" id="btnIngresoInvitado" value="Ingresar">
+            </form>
+        </div>
+
+        <!--Registro de USUARIO-->
+        <div id="screenRegistro">
+            <h2>Registro de Usuario:</h2>
+            <form id="registroCensista">
+                <label for="registroNombre">Ingrese su nombre:</label><br>
+                <input type="text" id="registroNombre"><br><br>
+                <label for="registroUsuario">Registre nombre de usuario:</label><br>
+                <input type="text" id="registroUsuario"><br><br>
+                <label for="registroPass">Registre una contraseña (Al menos 5 caracteres, una mayúscula, una minúscula y
+                    un número):</label><br>
+                <input type="password" id="registroPass"><br><br>
+                <input type="button" id="btnRegistrar" value="Registrarse">
+            </form>
+        </div>
+    </div>
+
+    <!--Index y menú CENSISTA-->
+    <div id="screenAccesoCensista">
+        <h2>Usuario logueado correctamente. Bienvenido!</h2>
+        <div id="menuBotonesCensista">
+            <nav>
+                <input type="button" value="Nuevo censo" id="btnARealizarCenso">
+                <input type="button" value="Ver mis precargas pendientes" id="btnAVerPrecargasPendientes">
+                <input type="button" value="Validar precargas pendientes" id="btnAValidarPrecarga">
+                <input type="button" value="Reasignar precargas" id="btnAReasignarPrecargas">
+                <input type="button" value="Visualización estadística" id="btnAEstadisticaCensista">
+                <input type="button" value="Cerrar sesión" id="btnLogoutCensista">
+            </nav>
+        </div>
+    </div>
+    <!--Realizar censo-->
+    <div id="screenRealizarCenso">
+        <br>
+        <hr><br>
+        <h2>Realizar Censo 2023</h2>
+        <form id="formCensoCensista">
+            <label for="nombreCenso">Nombre:</label><br>
+            <input type="text" id="nombreCenso"><br><br>
+            <label for="apellidoCenso">Apellido:</label><br>
+            <input type="text" id="apellidoCenso"><br><br>
+            <label for="edadCenso">Edad:</label><br>
+            <input type="number" id="edadCenso"><br><br>
+            <label for="cedulaCenso">Cédula de identidad:</label><br>
+            <input type="text" id="cedulaCenso" placeholder="0.000.000-0"><br><br>
+            <label for="comboDeptoCenso">Departamento de Residencia:</label><br>
+            <select id="comboDeptoCenso">
+            </select><br><br>
+            <label for="comboOcupacionCenso">Ocupación:</label><br>
+            <select id="comboOcupacionCenso"></select><br><br>
+            <input type="button" id="btnIngresarCenso" value="Confirmar">
+        </form>
+    </div>
+
+    <!--Validar precargas-->
+    <div id="screenValidarPrecarga">
+        <br>
+        <hr><br>
+        <h2>Editor de precargas</h2>
+        <label for="selectModPrecarga">Seleccionar Precarga</label>
+        <select id="selectModPrecarga"></select>
+        <input type="button" value="Seleccionar" id="btnCargarFormModPrecarga">
+        <br>
+        <form id="formModPrecarga">
+            <label for="nombreModPrecarga">Nombre:</label><br>
+            <input type="text" id="nombreModPrecarga"><br><br>
+            <label for="apellidoModPrecarga">Apellido:</label><br>
+            <input type="text" id="apellidoModPrecarga"><br><br>
+            <label for="edadModPrecarga">Edad:</label><br>
+            <input type="number" id="edadModPrecarga"><br><br>
+            <label for="cedulaModPrecarga">Cédula de identidad:</label><br>
+            <input type="text" id="cedulaModPrecarga" placeholder="0.000.000-0"><br><br>
+            <label for="comboDeptoModPrecarga">Departamento de Residencia:</label><br>
+            <select id="comboDeptoModPrecarga"></select><br><br>
+            <label for="comboOcupacionModPrecarga">Ocupación:</label><br>
+            <select id="comboOcupacionModPrecarga"></select><br><br>
+            <label for="comboStatusCensado">Censado:</label>
+            <select id="comboStatusCensado">
+                <option>No</option>
+                <option>Si</option>
+            </select><br>
+            <input type="button" id="btnIngresarModPrecarga" value="Confirmar">
+        </form>
+    </div>
+
+    <!--Reasignar precargas-->
+    <div id="screenReasignarPrecargas">
+        <br>
+        <hr><br>
+        <h2>Reasignar Precargas:</h2>
+        <label for="comboReasignarPrecarga">Seleccione una de sus precargas:</label>
+        <select id="comboReasignarPrecarga"></select><br><br>
+        <label for="comboReasignarCensista">Seleccione censista destino:</label>
+        <select id="comboReasignarCensista"></select><br><br>
+        <input type="button" value="Reasignar" id="btnReasignarPrecarga">
+    </div>
+
+    <!--Precargas pendientes-->
+    <div id="screenVerPrecargasPendientes">
+        <br>
+        <hr><br>
+        <h2>Mis censos por validar:</h2>
+        <table border="1px">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Edad</th>
+                    <th>C.I</th>
+                    <th>Departamento</th>
+                    <th>Ocupación</th>
+                    <th>Asignado a Censista</th>
+                </tr>
+            </thead>
+            <tbody id="tablaMisCensos">
+                <tr>
+                    <td colspan="7">Sin datos</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!--Estadísticas CENSISTA-->
+    <div id="screenEstadisticaCensista">
+        <br>
+        <hr><br>
+        <h2>Visualización estadística</h2>
+
+        <h3>Conteos generales</h3>
+        <table border>
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Datos</th>
+                </tr>
+            </thead>
+            <tbody id="tablaStatsDeptos">
+                <tr>
+                    <td colspan="2">Sin datos</td>
+                </tr>
+            </tbody>
+            <br>
+        </table>
+
+        <h3>Estadísticas de edad</h3>
+        <select id="comboStatsDeptoEdades"></select>
+        <input type="button" id="btnComboStatsDeptos" value="Seleccionar"><br><br>
+        <table border>
+            <thead>
+                <tr>
+                    <th>Departamento</th>
+                    <th>Censados mayores de edad</th>
+                    <th>Censados menores de edad</th>
+                </tr>
+            </thead>
+            <tbody id="tablaStatsEdades">
+                <tr>
+                    <td colspan="3">Sin datos</td>
+                </tr>
+            </tbody>
+        </table><br><br>
+    </div>
+
+    <!--Index y menú INVITADO-->
+    <div id="screenAccesoInvitado">
+        <h2>Accedió como invitado. Bienvenido!</h2>
+        <div id="menuBotonesInvitado">
+            <nav>
+                <input type="button" value="Precargar datos" id="btnAPrecargaDatos">
+                <input type="button" value="Buscar precarga de datos" id="btnAVerPrecarga">
+                <input type="button" value="Censados por departamento" id="btnAEstadisticaInvitado">
+                <input type="button" value="Cerrar sesión" id="btnLogoutInvitado">
+            </nav>
+        </div>
+    </div>
+
+    <!--Precargar datos-->
+    <div id="screenPrecargaDatos">
+        <br>
+        <hr><br>
+        <h2>Precargar Datos Censo 2023</h2>
+        <form id="formPrecargaInvitado">
+            <label for="nombrePrecarga">Nombre:</label><br>
+            <input type="text" id="nombrePrecarga"><br><br>
+            <label for="apellidoPrecarga">Apellido:</label><br>
+            <input type="text" id="apellidoPrecarga"><br><br>
+            <label for="edadPrecarga">Edad:</label><br>
+            <input type="number" id="edadPrecarga"><br><br>
+            <label for="cedulaPrecarga">Cédula de identidad:</label><br>
+            <input type="text" id="cedulaPrecarga" placeholder="0.000.000-0"><br><br>
+            <label for="comboDeptoPrecarga">Departamento de Residencia:</label><br>
+            <select id="comboDeptoPrecarga"></select><br><br>
+            <label for="comboOcupacionPrecarga">Ocupación:</label><br>
+            <select id="comboOcupacionPrecarga"></select><br><br>
+            <input type="button" id="btnEnviarPrecarga" value="Enviar">
+        </form>
+    </div>
+
+    <!--Visualizar precargas-->
+    <div id="screenVerPrecarga">
+        <br>
+        <hr><br>
+        <h2>Visualización precarga censo</h2>
+        <label for="buscarCedulaInvitado">Ingrese su cédula:</label><br>
+        <input type="text" id="buscarCedulaInvitado"><br><br>
+        <input type="button" value="Buscar" id="btnBuscarPrecargaInvitado">
+        <form id="formVerPrecargaInvitado">
+            <label for="nombreVerPrecargaInvitado">Nombre:</label><br>
+            <input type="text" id="nombreVerPrecargaInvitado"><br><br>
+            <label for="apellidoVerPrecargaInvitado">Apellido:</label><br>
+            <input type="text" id="apellidoVerPrecargaInvitado"><br><br>
+            <label for="edadVerPrecargaInvitado">Edad:</label><br>
+            <input type="number" id="edadVerPrecargaInvitado"><br><br>
+            <label for="cedulaVerPrecargaInvitado">Cédula de identidad:</label><br>
+            <input type="text" id="cedulaVerPrecargaInvitado" placeholder="0.000.000-0"><br><br>
+            <label for="comboDeptoVerPrecargaInvitado">Departamento de Residencia:</label><br>
+            <select id="comboDeptoVerPrecargaInvitado"></select><br><br>
+            <label for="comboOcupacionVerPrecargaInvitado">Ocupación:</label><br>
+            <select id="comboOcupacionVerPrecargaInvitado"></select><br><br>
+            <input type="button" id="btnActualizarPrecarga" value="Actualizar datos">
+            <input type="button" id="btnBorrarDatosPrecarga" value="Borrar datos">
+    </div>
+
+    <!--Estadísticas INVITADO-->
+    <div id="screenEstadisticaInvitado">
+        <br>
+        <hr><br>
+        <h2>Censados por departamento</h2>
+        <table border="1px">
+            <thead>
+                <tr>
+                    <th>Departamento</th>
+                    <th>Estudian</th>
+                    <th>Trabajan</th>
+                    <th>Dependientes o Independientes</th>
+                    <th>Porcentaje del total de censados</th>
+                </tr>
+            </thead>
+            <tbody id="tablaStatsInvitado">
+                <tr>
+                    <td colspan="4">Sin datos</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!--Pie de página-->
+    <div id="footer">
+        <p>Obligatorio de Programación 1 - 1er semestre 2023 - Realizado por: Manuel Pirez y Matías Tournier</p>
+    </div>
+</body>
+
+</html>
